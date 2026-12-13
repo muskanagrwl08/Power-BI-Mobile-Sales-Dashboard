@@ -11,7 +11,7 @@ Interactive Mobile Sales Analytics Dashboard using Power BI and DAX.
 
 Watch this short demonstration to explore the dashboard's interactive slicers, dynamic KPI updates, cross-filtering, and responsive visualizations.
 
-[▶ Watch Dashboard Demo](Screen%20Recording%202026-12-14%20004644.mp4)
+[▶ Watch Dashboard Demo](https://github.com/muskanagrwl08/Power-BI-Mobile-Sales-Dashboard/raw/main/Screen%20Recording%202026-12-14%20004644.mp4)
 
 
 ## Project Overview
