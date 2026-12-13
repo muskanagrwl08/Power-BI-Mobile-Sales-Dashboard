@@ -2,6 +2,18 @@
 Interactive Mobile Sales Analytics Dashboard using Power BI and DAX.
 # Mobile Sales Analytics Dashboard | Power BI
 
+## Dashboard Preview
+
+![Mobile Sales Dashboard](Screenshot%202026-12-14%20002457.png)
+
+
+## Interactive Dashboard Demo
+
+Watch this short demonstration to explore the dashboard's interactive slicers, dynamic KPI updates, cross-filtering, and responsive visualizations.
+
+[▶ Watch Dashboard Demo](Screen%20Recording%202026-12-14%20004644.mp4)
+
+
 ## Project Overview
 
 Developed an interactive Power BI dashboard to analyze mobile sales performance, customer purchasing patterns, transaction volumes, and payment methods across different cities, brands, mobile models, and time periods.
@@ -70,9 +82,6 @@ Applied aggregation and calculation functions to generate dynamic business metri
 - Interactive Reporting
 - Business Performance Analysis
 
-## Dashboard Preview
-
-![Mobile Sales Dashboard](Screenshot%202026-12-14%20002457.png)
 
 ## Learning Outcomes
 
